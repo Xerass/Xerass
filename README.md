@@ -98,16 +98,16 @@ xerass@github:~$ tree -L 2 ~/stack
 xerass@github:~$ gh profile --summary
 
   user      Xerass
-  repos     29 public (non-fork)
+  repos     30 public (non-fork)
   stars     0   forks 2
-  followers 3   following 2
-  synced    2026-12-06 11:52 UTC
+  followers 4   following 2
+  synced    2026-12-07 13:20 UTC
 
  LANGUAGES ─────────────────────────────────────────────────────
 
 xerass@github:~$ gh langs --top 8 --exclude jupyter
 
-  Python      ██████████████░░░░░░░░░░░░   53.1%   534.2 KB
+  Python      ██████████████░░░░░░░░░░░░   53.2%   535.8 KB
   TypeScript  ██████░░░░░░░░░░░░░░░░░░░░   23.7%   238.6 KB
   C           ███░░░░░░░░░░░░░░░░░░░░░░░   13.3%   134.1 KB
   Cuda        ██░░░░░░░░░░░░░░░░░░░░░░░░    5.9%    59.8 KB
@@ -134,9 +134,9 @@ xerass@github:~$ gh contrib --since 12mo --graph monthly
   Sep 2026  ██████████░░░░░░░░░░░░░░░░    35
   Oct 2026  █████████░░░░░░░░░░░░░░░░░    31
   Nov 2026  ██████░░░░░░░░░░░░░░░░░░░░    22
-  Dec 2026  ███░░░░░░░░░░░░░░░░░░░░░░░    10
+  Dec 2026  ████░░░░░░░░░░░░░░░░░░░░░░    13
 
-  total 730 contributions   commits 671   PRs 8   issues 0
+  total 726 contributions   commits 667   PRs 8   issues 0
   busiest day  2026-04-29  (15)
 ```
 <!--STATS:END-->
